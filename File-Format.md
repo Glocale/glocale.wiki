@@ -20,7 +20,7 @@ In nested format, you can use dot notation to access the value (e.g `my.key`). K
 
 In both formats, the following accessors result in:
 
-- `my` -> `"Hello!"`
-- `my.key` -> `"Hello world!"`
+- `my` -> `Hello!`
+- `my.key` -> `Hello world!`
 
 `.` being a special key in the Nested format for the root value of each key.
